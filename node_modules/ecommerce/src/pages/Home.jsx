@@ -19,14 +19,14 @@ export default function Home() {
 
   return (
     <div className="space-y-12">
-      <section className="bg-gradient-to-r from-orange-500 via-orange-400 to-pink-500 text-white rounded-b-[3rem] shadow-[0_32px_90px_-40px_rgba(236,72,153,0.65)]">
+      <section className="bg-gradient-to-r from-orange-500 via-orange-400 to-pink-500 text-white shadow-[0_32px_90px_-40px_rgba(236,72,153,0.65)]">
         <div className="container mx-auto px-4 py-20">
           <div className="max-w-3xl space-y-8">
             <span className="text-sm uppercase tracking-[0.4em] text-white/80">Curated essentials</span>
             <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">Design-forward goods for everyday life.</h1>
             <p className="max-w-2xl text-lg text-white/90">Browse categories, filter in real time, and build your cart — all client-side after one fetch.</p>
             <div>
-              <Link to="/products" className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-slate-900 shadow-lg shadow-black/10 hover:shadow-xl">
+              <Link to="/products" className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-orange-600 shadow-lg shadow-black/10 hover:shadow-xl">
                 Shop collection
               </Link>
             </div>
@@ -37,8 +37,8 @@ export default function Home() {
       <section className="container mx-auto px-4">
         <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="text-sm uppercase tracking-[0.4em] text-slate-500">Featured picks</p>
-            <h2 className="text-2xl font-semibold text-slate-900">Highlight new from the catalog</h2>
+            <h2 className="text-3xl font-semibold text-slate-900">Featured picks</h2>
+            <p className="text-lg text-slate-600">Highlight new from the catalog</p>
           </div>
           <Link to="/products" className="text-sm font-medium text-slate-600 hover:text-slate-900">View all →</Link>
         </div>
