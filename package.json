@@ -6,6 +6,9 @@
   ],
   "scripts": {
     "start": "npm --workspace=ecommerce run dev",
-    "dev": "npm --workspace=ecommerce run dev"
+    "dev": "npm --workspace=ecommerce run dev",
+    "build": "npm --workspace=ecommerce run build",
+    "preview": "npm --workspace=ecommerce run preview",
+    "lint": "npm --workspace=ecommerce run lint"
   }
 }
