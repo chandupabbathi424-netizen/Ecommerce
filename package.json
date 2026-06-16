@@ -1,0 +1,11 @@
+{
+  "name": "ecommerce-root",
+  "private": true,
+  "workspaces": [
+    "ecommerce"
+  ],
+  "scripts": {
+    "start": "npm --workspace=ecommerce run dev",
+    "dev": "npm --workspace=ecommerce run dev"
+  }
+}
