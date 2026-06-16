@@ -37,8 +37,8 @@ export default function Home() {
       <section className="container mx-auto px-4">
         <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <h2 className="text-3xl font-semibold text-slate-900">Featured picks</h2>
-            <p className="text-lg text-slate-600">Highlight new from the catalog</p>
+            <h2 className="text-3xl font-semibold text-slate-900 dark:text-white">Featured picks</h2>
+            <p className="text-lg text-slate-600 dark:text-white">Highlight new from the catalog</p>
           </div>
           <Link to="/products" className="text-sm font-medium text-slate-600 hover:text-slate-900">View all →</Link>
         </div>
